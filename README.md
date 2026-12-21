@@ -4,6 +4,12 @@ An interactive **Hospital Room Dashboard** built with **Microsoft Power BI** to 
 
 ![Hospital Room Dashboard overview](assets/hospital-room-dashboard-overview.svg)
 
+## 🎬 Animated Dashboard Preview
+
+![Animated Hospital Room Dashboard preview](assets/hospital-room-dashboard-animated-preview.svg)
+
+The preview cycles between the Monthly View and the Day-wise patient activity view. It is an illustrative animation based on the supplied report screenshots and the visual layout extracted from the PBIX file; it is not a screen recording of live Power BI interactions.
+
 ## 📊 Dashboard Views
 
 The report includes two complementary views:
