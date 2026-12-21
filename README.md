@@ -1,6 +1,6 @@
 
 
-https://github.com/user-attachments/assets/f8283a76-2e2c-490b-bdf6-6221c9bf19c0
+
 
 # 🏥 Hospital Room Dashboard | Power BI
 
