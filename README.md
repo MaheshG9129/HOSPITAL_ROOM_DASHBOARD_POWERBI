@@ -8,6 +8,10 @@ An interactive **Hospital Room Dashboard** built with **Microsoft Power BI** to 
 
 ![Hospital Room Dashboard overview](assets/hospital-room-dashboard-overview.svg)
 
+## 🎬 Project Demo Video
+
+https://github.com/user-attachments/assets/f8283a76-2e2c-490b-bdf6-6221c9bf19c0
+
 ## 🎬 Animated Dashboard Preview
 
 ![Animated Hospital Room Dashboard preview](assets/hospital-room-dashboard-animated-preview.svg)
